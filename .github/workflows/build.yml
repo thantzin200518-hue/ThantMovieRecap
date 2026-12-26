@@ -23,5 +23,5 @@ jobs:
       - name: Add logo
         run: |
           mkdir -p app/src/main/res/mipmap-xxxhdpi
-          cp Thant.png app/src/main/res/mipmap-xxxhdpi/logo.png
+          cp thant.png app/src/main/res/mipmap-xxxhdpi/logo.png
           sed -i 's#@android:drawable/ic_media_play#@mipmap/logo#' app/src/main/AndroidManifest.xml
